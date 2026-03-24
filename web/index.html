@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="A new Flutter project.">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="offline_sync_queue">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  <link rel="icon" type="image/png" href="favicon.png"/>
+  <title>offline_sync_queue</title>
+  <link rel="manifest" href="manifest.json">
+  
+  <!-- Firebase SDK - MUST be loaded BEFORE Flutter -->
+  <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore.js"></script>
+  
+  <script>
+    // Your web app's Firebase configuration
+    const firebaseConfig = {
+      apiKey: "AIzaSyB2H7m5URFWUoipacdHJXGXfJQw4dFJZvk",
+      authDomain: "offline-sync-queue.firebaseapp.com",
+      projectId: "offline-sync-queue",
+      storageBucket: "offline-sync-queue.firebasestorage.app",
+      messagingSenderId: "699327611451",
+      appId: "1:699327611451:web:f47a07473b4e0c397d921e"
+    };
+    
+    // Initialize Firebase
+    firebase.initializeApp(firebaseConfig);
+    console.log('Firebase initialized from HTML');
+    
+    // Set Firestore settings for better performance
+    const db = firebase.firestore();
+    db.settings({ 
+      experimentalForceLongPolling: true,
+      cacheSizeBytes: 0
+    });
+    console.log('Firestore configured');
+  </script>
+</head>
+<body>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "699327611451",
+    "project_id": "offline-sync-queue",
+    "storage_bucket": "offline-sync-queue.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:699327611451:android:256a283aa15272b87d921e",
+        "android_client_info": {
+          "package_name": "com.example.offline_sync_queue"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD7MGXcNR_DNonnD1rjo1g1qgKipp7awy8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
